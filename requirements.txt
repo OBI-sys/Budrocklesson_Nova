@@ -1,0 +1,6 @@
+# Nova 会話履歴ライブラリ 必要パッケージ
+# インストール:  pip install -r requirements.txt
+
+boto3>=1.34.0        # AWS SDK for Python (Bedrock & S3)
+python-dotenv>=1.0.0 # .env から環境変数を読み込み
+jupyter>=1.0.0       # Jupyter Notebook 実行用（例えば example_notebook.ipynb）
